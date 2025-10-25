@@ -1,0 +1,6 @@
+[submodule "scone"]
+	path = scone
+	url = https://github.com/sfahlman/scone
+[submodule "talktown"]
+	path = talktown
+	url = https://github.com/james-owen-ryan/talktown
